@@ -1,0 +1,22 @@
+Name       Satyam Kumar Singh
+Roll No    25F2000733
+Top 5 Commands  and Purpose
+
+1 ls -- list the contents of a directory. the command is used to view files and subdirectories within the current working directory or a specified directory
+
+
+2 cd -- changes the current directory . the command allow the navigation between diffrent directories in the file system
+
+
+3 pwd -- print the working directory. the command displays the full path of thecurrent directory you are in 
+
+
+4 mkdir -- makes a new directory. this command creates a new directory folder
+
+5 rm -- remove files or directories . this command  is used to delete files or with the  appropriate options , entire directories
+
+   55  vim profile.txt
+   56  touch commands.txt
+   57  vim commands.txt
+   58   touch log.txt
+   59  history | tail -n 5 >> log.txt

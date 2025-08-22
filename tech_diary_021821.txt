@@ -1,5 +1,5 @@
 Name       Satyam Kumar Singh
-Roll No    25F2000733
+Roll No    25F20345345
 Top 5 Commands  and Purpose
 
 1 ls -- list the contents of a directory. the command is used to view files and subdirectories within the current working directory or a specified directory
